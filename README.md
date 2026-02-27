@@ -28,3 +28,4 @@ Une liste de ressources sur Bitcoin ou en relation avec les crypto-monnaies.
 ## Associations/Groupes
 
 - **Bitcoin Amiens** ;) : les [meetups](https://www.meetup.com/Bitcoin-Amiens-Meetup/) et le chat [discord](discordapp.com/invite/dKE57Aq).
+- [BitcoinCompanies](https://bitcoincompanies.co/) - Corporate Bitcoin treasury map and leaderboard (claimed vs verified).
